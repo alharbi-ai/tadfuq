@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tadfuq · Real-Time Data Platform on GCP</title>
+<meta name="claude:search" content="An interactive console for a real-time data platform on Google Cloud, with a dark navy sidebar. It shows an animated architecture from Oracle, PostgreSQL, MySQL, APIs and SCADA sources through Datastream, Pub/Sub, Dataflow and Cloud Composer into BigQuery bronze, silver and gold layers, plus a live CDC replication simulator with MERGE, a streaming windowing and watermark visualizer, a BigQuery cost optimizer, data quality checks and lineage, policy tags and row-level security by role, and FinOps with Terraform, all on simulated data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Inter+Tight:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+ <aside class="side" id="side" aria-label="Navigation">
+  <div class="brand"><div class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2a4a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7c3 0 3 3 6 3s3-3 6-3 3 3 6 3"/><path d="M3 13c3 0 3 3 6 3s3-3 6-3 3 3 6 3"/></svg></div><div><b>Tadfuq</b><span>Real-time data platform · GCP</span></div></div>
+  <nav class="nav" id="nav"></nav>
+  <div class="env"><span><span class="dot live"></span>&nbsp; prod · me-central2 (Dammam)</span><span>45 pipelines · 4 TB/day</span><span>Designed by Abdulaziz Al-Harbi</span></div>
+ </aside>
+ <div class="scrim" id="scrim"></div>
+ <div class="main">
+  <header class="top">
+   <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+   <div><div class="crumb" id="crumb">Platform</div><h1 id="ttl">Overview</h1></div>
+   <div class="sp"></div>
+   <span class="pill warn">Interactive prototype · simulated data</span>
+   <button id="tourBtn" class="pri" type="button">▶ Guided demo</button>
+   <button id="themeBtn" class="lang" type="button" aria-label="Toggle dark mode"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+   <button id="langBtn" class="lang" type="button">العربية</button>
+   <span class="pill mono" id="clock">--:--:--</span>
+  </header>
+  <main class="view" id="view"><p class="mut">Loading…</p></main>
+ </div>
+</div>
+<script src="i18n-ar.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
